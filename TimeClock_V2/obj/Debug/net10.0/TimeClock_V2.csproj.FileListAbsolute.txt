@@ -1,0 +1,15 @@
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\bin\Debug\net10.0\TimeClock_V2.exe
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\bin\Debug\net10.0\TimeClock_V2.deps.json
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\bin\Debug\net10.0\TimeClock_V2.runtimeconfig.json
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\bin\Debug\net10.0\TimeClock_V2.dll
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\bin\Debug\net10.0\TimeClock_V2.pdb
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.AssemblyInfoInputs.cache
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.AssemblyInfo.cs
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.csproj.CoreCompileInputs.cache
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.sourcelink.json
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.dll
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\refint\TimeClock_V2.dll
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.pdb
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\TimeClock_V2.genruntimeconfig.cache
+C:\Users\EDISON\Documents\Proyectos\TimeClock_V2\TimeClock_V2\obj\Debug\net10.0\ref\TimeClock_V2.dll
